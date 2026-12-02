@@ -25,20 +25,27 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:20261204-tartiflette-veillee@apel-sainte-bernadette.fr
-DTSTAMP:20261202T100000Z
+SEQUENCE:1
+DTSTAMP:20261202T141500Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
-SUMMARY:Tartiflette de la veillée\, date limite de commande
-DESCRIPTION:Tartiflette servie à la veillée de Noël à partir de 18h30\, uniquement sur commande préalable avant le 4 décembre : https://www.helloasso.com/associations/association-de-parents-d-eleves-de-l-enseignement-libre-apel-ste-bernadette/evenements/tartiflette-noel-2026
+SUMMARY:Tartiflette de la veillée\, fin des commandes
+DESCRIPTION:Fin des commandes ce vendredi 4 décembre. Tartiflette servie à la veillée de Noël à partir de 18h30\, uniquement sur précommande. https://www.helloasso.com/associations/association-de-parents-d-eleves-de-l-enseignement-libre-apel-ste-bernadette/evenements/tartiflette-noel-2026
 STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:PT9H
+ACTION:DISPLAY
+DESCRIPTION:Dernier jour pour commander la tartiflette
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:20261211-veillee-noel@apel-sainte-bernadette.fr
-DTSTAMP:20261202T100000Z
+SEQUENCE:1
+DTSTAMP:20261202T141500Z
 DTSTART;TZID=Europe/Paris:20261211T163000
 DTEND;TZID=Europe/Paris:20261211T193000
 SUMMARY:Veillée de Noël
-DESCRIPTION:À partir de 16h30 (heure de fin non communiquée). Crèche vivante\, chants de Noël des enfants\, churros\, tartiflette\, vin chaud et bière de Noël.
+DESCRIPTION:À partir de 16h30 (heure de fin non communiquée). Goûter\, chocolat chaud et vin chaud offerts\, danse des CP et CE1\, chants de Noël des enfants\, crèche vivante des CE1\, CE2\, CM1 et CM2\, musiques jouées par 4 enfants. Churros\, bière de Noël et tartiflette à partir de 18h30 (sur précommande). Créateurs et artisans locaux. Dernier jour pour rapporter les boîtes solidaires.
 LOCATION:École Sainte Bernadette\, 15 rue Nicolas Bataille\, 49000 Angers
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -48,8 +55,17 @@ DESCRIPTION:Rappel Veillée de Noël
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:20261211-boites-solidaires@apel-sainte-bernadette.fr
+DTSTAMP:20261202T141500Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Dernier jour pour rapporter la boîte solidaire à l'école
+DESCRIPTION:Consignes et informations pour bien remplir la boîte : https://mattcodye.github.io/apel-sainte-bernadette/flyers/boites-solidaires-2026.pdf
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:20261231-fin-collecte-cours@apel-sainte-bernadette.fr
-DTSTAMP:20261202T100000Z
+DTSTAMP:20261202T141500Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Dernier jour de la collecte pour les cours
@@ -63,7 +79,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:20270130-matinee-coup-de-pouce@apel-sainte-bernadette.fr
-DTSTAMP:20261202T100000Z
+DTSTAMP:20261202T141500Z
 DTSTART;TZID=Europe/Paris:20270130T090000
 DTEND;TZID=Europe/Paris:20270130T120000
 SUMMARY:Matinée coup de pouce (OGEC)
@@ -78,7 +94,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:20270313-matinee-coup-de-pouce@apel-sainte-bernadette.fr
-DTSTAMP:20261202T100000Z
+DTSTAMP:20261202T141500Z
 DTSTART;TZID=Europe/Paris:20270313T090000
 DTEND;TZID=Europe/Paris:20270313T120000
 SUMMARY:Matinée coup de pouce (OGEC)
@@ -93,7 +109,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:20270410-matinee-coup-de-pouce@apel-sainte-bernadette.fr
-DTSTAMP:20261202T100000Z
+DTSTAMP:20261202T141500Z
 DTSTART;TZID=Europe/Paris:20270410T090000
 DTEND;TZID=Europe/Paris:20270410T120000
 SUMMARY:Matinée coup de pouce (OGEC)
@@ -108,7 +124,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:20270612-matinee-coup-de-pouce@apel-sainte-bernadette.fr
-DTSTAMP:20261202T100000Z
+DTSTAMP:20261202T141500Z
 DTSTART;TZID=Europe/Paris:20270612T090000
 DTEND;TZID=Europe/Paris:20270612T120000
 SUMMARY:Matinée coup de pouce (OGEC)
