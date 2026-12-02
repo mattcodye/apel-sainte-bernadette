@@ -1,0 +1,124 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//APEL Sainte Bernadette//Gazette 8 decembre 2026//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:École Sainte Bernadette décembre 2026
+X-WR-TIMEZONE:Europe/Paris
+BEGIN:VTIMEZONE
+TZID:Europe/Paris
+X-LIC-LOCATION:Europe/Paris
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:20261204-tartiflette-veillee@apel-sainte-bernadette.fr
+DTSTAMP:20261202T100000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Tartiflette de la veillée\, date limite de commande
+DESCRIPTION:Tartiflette servie à la veillée de Noël à partir de 18h30\, uniquement sur commande préalable avant le 4 décembre : https://www.helloasso.com/associations/association-de-parents-d-eleves-de-l-enseignement-libre-apel-ste-bernadette/evenements/tartiflette-noel-2026
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20261211-veillee-noel@apel-sainte-bernadette.fr
+DTSTAMP:20261202T100000Z
+DTSTART;TZID=Europe/Paris:20261211T163000
+DTEND;TZID=Europe/Paris:20261211T193000
+SUMMARY:Veillée de Noël
+DESCRIPTION:À partir de 16h30 (heure de fin non communiquée). Crèche vivante\, chants de Noël des enfants\, churros\, tartiflette\, vin chaud et bière de Noël.
+LOCATION:École Sainte Bernadette\, 15 rue Nicolas Bataille\, 49000 Angers
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Rappel Veillée de Noël
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-fin-collecte-cours@apel-sainte-bernadette.fr
+DTSTAMP:20261202T100000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Dernier jour de la collecte pour les cours
+DESCRIPTION:Végétalisation des cours de l'école Sainte Bernadette. Don défiscalisé à 66 % sur https://jaidemonecole.org/campaigns/3368-vegetalisation-des-cours-de-l-ecole-sainte-bernadette
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:Rappel fin de la collecte pour les cours
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270130-matinee-coup-de-pouce@apel-sainte-bernadette.fr
+DTSTAMP:20261202T100000Z
+DTSTART;TZID=Europe/Paris:20270130T090000
+DTEND;TZID=Europe/Paris:20270130T120000
+SUMMARY:Matinée coup de pouce (OGEC)
+DESCRIPTION:Horaires à confirmer (9h-12h le 28 novembre). Pré-inscription sur https://docs.google.com/forms/d/e/1FAIpQLScyhZSqmybEsbUTMKwRo7Q7rI_HYJxujz8lubqVI5vCYuiJ5g/viewform
+LOCATION:École Sainte Bernadette\, 15 rue Nicolas Bataille\, 49000 Angers
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Rappel Matinée coup de pouce (OGEC)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270313-matinee-coup-de-pouce@apel-sainte-bernadette.fr
+DTSTAMP:20261202T100000Z
+DTSTART;TZID=Europe/Paris:20270313T090000
+DTEND;TZID=Europe/Paris:20270313T120000
+SUMMARY:Matinée coup de pouce (OGEC)
+DESCRIPTION:Horaires à confirmer (9h-12h le 28 novembre). Pré-inscription sur https://docs.google.com/forms/d/e/1FAIpQLScyhZSqmybEsbUTMKwRo7Q7rI_HYJxujz8lubqVI5vCYuiJ5g/viewform
+LOCATION:École Sainte Bernadette\, 15 rue Nicolas Bataille\, 49000 Angers
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Rappel Matinée coup de pouce (OGEC)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270410-matinee-coup-de-pouce@apel-sainte-bernadette.fr
+DTSTAMP:20261202T100000Z
+DTSTART;TZID=Europe/Paris:20270410T090000
+DTEND;TZID=Europe/Paris:20270410T120000
+SUMMARY:Matinée coup de pouce (OGEC)
+DESCRIPTION:Horaires à confirmer (9h-12h le 28 novembre). Pré-inscription sur https://docs.google.com/forms/d/e/1FAIpQLScyhZSqmybEsbUTMKwRo7Q7rI_HYJxujz8lubqVI5vCYuiJ5g/viewform
+LOCATION:École Sainte Bernadette\, 15 rue Nicolas Bataille\, 49000 Angers
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Rappel Matinée coup de pouce (OGEC)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270612-matinee-coup-de-pouce@apel-sainte-bernadette.fr
+DTSTAMP:20261202T100000Z
+DTSTART;TZID=Europe/Paris:20270612T090000
+DTEND;TZID=Europe/Paris:20270612T120000
+SUMMARY:Matinée coup de pouce (OGEC)
+DESCRIPTION:Horaires à confirmer (9h-12h le 28 novembre). Pré-inscription sur https://docs.google.com/forms/d/e/1FAIpQLScyhZSqmybEsbUTMKwRo7Q7rI_HYJxujz8lubqVI5vCYuiJ5g/viewform
+LOCATION:École Sainte Bernadette\, 15 rue Nicolas Bataille\, 49000 Angers
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Rappel Matinée coup de pouce (OGEC)
+END:VALARM
+END:VEVENT
+END:VCALENDAR
