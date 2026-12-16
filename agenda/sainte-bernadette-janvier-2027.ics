@@ -113,11 +113,12 @@ LOCATION:APEL Sainte Bernadette, Angers
 END:VEVENT
 BEGIN:VEVENT
 UID:20270130-matinee-coup-de-pouce@apel-sainte-bernadette.fr
-DTSTAMP:20261202T141500Z
+DTSTAMP:20261216T165500Z
 DTSTART;TZID=Europe/Paris:20270130T090000
 DTEND;TZID=Europe/Paris:20270130T120000
+SEQUENCE:1
 SUMMARY:Matinée coup de pouce (OGEC)
-DESCRIPTION:Horaires à confirmer (9h-12h le 28 novembre). Pré-inscription sur https://docs.google.com/forms/d/e/1FAIpQLScyhZSqmybEsbUTMKwRo7Q7rI_HYJxujz8lubqVI5vCYuiJ5g/viewform
+DESCRIPTION:Matinée coup de pouce de l'OGEC pour prendre soin des cours. Horaires à confirmer.
 LOCATION:École Sainte Bernadette\, 15 rue Nicolas Bataille\, 49000 Angers
 STATUS:CONFIRMED
 BEGIN:VALARM
