@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noimageindex, noarchive">
+<meta name="googlebot" content="noindex, nofollow, noimageindex">
+<title>Veillée de Noël 2026, École Sainte Bernadette</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f2f5ef,#0e1511);--ink:light-dark(#1f2d3d,#f1f5f2);--soft:light-dark(#4a5563,#c6d0c9);--rose:#c21f7a}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Montserrat,"Helvetica Neue",Arial,sans-serif;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+header{background:var(--rose);color:#fff;text-align:center;padding:44px 20px 40px}
+header p{margin:0 0 6px;font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#ffd9ea}
+header h1{margin:0 0 10px;font-size:clamp(30px,6vw,46px);line-height:1.08;font-weight:800}
+header span{font-size:15px;color:#ffe3ef}
+main{max-width:1160px;margin:0 auto;padding:24px 16px 48px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:14px}
+figure{margin:0;position:relative;border-radius:16px;overflow:hidden;cursor:zoom-in;aspect-ratio:4/3;background:#00000014}
+figure.p{aspect-ratio:3/4}
+figure img{width:100%;height:100%;object-fit:cover;display:block;pointer-events:none;-webkit-user-drag:none}
+figure::after{content:"";position:absolute;inset:0}
+figcaption{position:absolute;left:10px;bottom:10px;background:#1f2d3dcc;color:#fff;font-size:13px;font-weight:700;padding:5px 11px;border-radius:999px}
+.note{text-align:center;color:var(--soft);font-size:14px;margin:28px 0 0}
+#vue{position:fixed;inset:0;background:#0b0f14f2;display:none;align-items:center;justify-content:center;z-index:9}
+#vue.on{display:flex}
+#vue img{max-width:94vw;max-height:84vh;border-radius:12px;pointer-events:none;-webkit-user-drag:none}
+#vue::after{content:"";position:absolute;inset:0;pointer-events:none}
+#vue button{position:absolute;background:#ffffff22;color:#fff;border:0;border-radius:999px;width:48px;height:48px;font:700 22px Montserrat,sans-serif;cursor:pointer;z-index:2}
+#vue button:focus-visible{outline:3px solid #ffd9ea}
+#fermer{top:16px;right:16px}#prec{left:12px}#suiv{right:12px}
+#leg{position:absolute;bottom:18px;left:0;right:0;text-align:center;color:#fff;font-size:14px;font-weight:700}
+</style>
+</head>
+<body oncontextmenu="return false">
+<header>
+<p>École Sainte Bernadette</p>
+<h1>Veillée de Noël 2026</h1>
+<span>Merci de garder ces photos pour les familles de l’école et de ne pas les partager.</span>
+</header>
+<main>
+<div class="grid" id="grille"></div>
+<p class="note">Rendez-vous l’année prochaine&nbsp;!</p>
+</main>
+<div id="vue" role="dialog" aria-modal="true" aria-label="Photo agrandie">
+<button id="fermer" aria-label="Fermer">&#10005;</button>
+<button id="prec" aria-label="Photo précédente">&#8249;</button>
+<img id="grande" alt="">
+<button id="suiv" aria-label="Photo suivante">&#8250;</button>
+<p id="leg"></p>
+</div>
+<script>
+{
+const P=[
+ ["veillee","La cour illuminée",0],["creche-vivante","La crèche vivante",0],["danse","La danse des CP et CE1",0],["chants","Les chants de Noël",0],
+ ["stand-illustrations","Illustrations",1],["stand-livres","Livres et cadeaux",1],["stand-crochet","Crochet et bijoux",1],["stand-fleurs","Fleurs et décorations",1],["stand-textile","Créations textiles",1]
+];
+const g=document.getElementById('grille'),v=document.getElementById('vue'),im=document.getElementById('grande'),lg=document.getElementById('leg');
+g.innerHTML=P.map((p,i)=>`<figure class="${p[2]?'p':''}" data-i="${i}" tabindex="0" role="button" aria-label="Agrandir : ${p[1]}"><img src="photos/${p[0]}.jpg" alt="${p[1]}" loading="lazy" draggable="false"><figcaption>${p[1]}</figcaption></figure>`).join('');
+let cur=0;
+const show=i=>{cur=(i+P.length)%P.length;im.src=`photos/${P[cur][0]}.jpg`;im.alt=P[cur][1];lg.textContent=P[cur][1]};
+const open=i=>{show(i);v.classList.add('on');document.getElementById('fermer').focus()};
+const close=()=>v.classList.remove('on');
+g.addEventListener('click',e=>{const f=e.target.closest('figure');if(f)open(+f.dataset.i)});
+g.addEventListener('keydown',e=>{const f=e.target.closest('figure');if(f&&(e.key==='Enter'||e.key===' ')){e.preventDefault();open(+f.dataset.i)}});
+document.getElementById('fermer').onclick=close;
+document.getElementById('prec').onclick=()=>show(cur-1);
+document.getElementById('suiv').onclick=()=>show(cur+1);
+v.addEventListener('click',e=>{if(e.target===v)close()});
+addEventListener('keydown',e=>{if(!v.classList.contains('on'))return;if(e.key==='Escape')close();if(e.key==='ArrowLeft')show(cur-1);if(e.key==='ArrowRight')show(cur+1)});
+addEventListener('dragstart',e=>e.preventDefault());
+}
+</script>
+</body>
+</html>

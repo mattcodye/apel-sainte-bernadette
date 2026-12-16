@@ -1,0 +1,129 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//APEL Sainte Bernadette//Gazette 9 Noel 2026//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:École Sainte Bernadette Noël et janvier
+X-WR-TIMEZONE:Europe/Paris
+BEGIN:VTIMEZONE
+TZID:Europe/Paris
+X-LIC-LOCATION:Europe/Paris
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:20261224-messe-noel-19h@apel-sainte-bernadette.fr
+DTSTAMP:20261216T163500Z
+DTSTART;TZID=Europe/Paris:20261224T190000
+DTEND;TZID=Europe/Paris:20261224T200000
+SUMMARY:Messe de Noël (paroisse Sainte Bernadette)
+DESCRIPTION:Messe de Noël de la paroisse Sainte Bernadette. Heure de fin non communiquée.
+LOCATION:Paroisse Sainte Bernadette\, Angers
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-PT2H
+ACTION:DISPLAY
+DESCRIPTION:Messe de Noël à 19h
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-messe-noel-9h@apel-sainte-bernadette.fr
+DTSTAMP:20261216T163500Z
+DTSTART;TZID=Europe/Paris:20261225T090000
+DTEND;TZID=Europe/Paris:20261225T100000
+SUMMARY:Messe de Noël (paroisse Sainte Bernadette)
+DESCRIPTION:Messe du jour de Noël à 9h. Autre messe à 10h30. Heure de fin non communiquée.
+LOCATION:Paroisse Sainte Bernadette\, Angers
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-messe-noel-10h30@apel-sainte-bernadette.fr
+DTSTAMP:20261216T163500Z
+DTSTART;TZID=Europe/Paris:20261225T103000
+DTEND;TZID=Europe/Paris:20261225T113000
+SUMMARY:Messe de Noël (paroisse Sainte Bernadette)
+DESCRIPTION:Messe du jour de Noël à 10h30. Heure de fin non communiquée.
+LOCATION:Paroisse Sainte Bernadette\, Angers
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-fin-collecte-cours@apel-sainte-bernadette.fr
+DTSTAMP:20261216T163500Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Dernier jour de la collecte pour les cours
+DESCRIPTION:Végétalisation des cours de l'école Sainte Bernadette. Don défiscalisé à 66 % sur https://jaidemonecole.org/campaigns/3368-vegetalisation-des-cours-de-l-ecole-sainte-bernadette
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:Rappel fin de la collecte pour les cours
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-epiphanie@apel-sainte-bernadette.fr
+DTSTAMP:20261216T163500Z
+DTSTART;TZID=Europe/Paris:20270107T100000
+DTEND;TZID=Europe/Paris:20270107T110000
+SUMMARY:Célébration de l'Épiphanie (école)
+DESCRIPTION:Célébration de l'Épiphanie de l'école à l'église Sainte Bernadette. Heure de fin non communiquée.
+LOCATION:Église Sainte Bernadette\, Angers
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Célébration de l'Épiphanie demain à 10h
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270114-conseil-etablissement@apel-sainte-bernadette.fr
+DTSTAMP:20261216T163500Z
+DTSTART;TZID=Europe/Paris:20270114T183000
+DTEND;TZID=Europe/Paris:20270114T200000
+SUMMARY:Conseil d'établissement
+DESCRIPTION:Travail sur l'évaluation externe avec le retour des enquêtes enfants et familles.
+LOCATION:Salle de motricité\, École Sainte Bernadette\, 15 rue Nicolas Bataille\, 49000 Angers
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Conseil d'établissement demain à 18h30
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:5167f776-7663-42a4-86f6-f3f25048315d@apel-sainte-bernadette.fr
+DTSTAMP:20261001T091820Z
+DTSTART;TZID=Europe/Paris:20270119T203000
+DTEND;TZID=Europe/Paris:20270119T220000
+SUMMARY:CA APEL Sainte Bernadette
+DESCRIPTION:Réunion du Conseil d'Administration APEL Sainte Bernadette Angers
+LOCATION:APEL Sainte Bernadette, Angers
+END:VEVENT
+BEGIN:VEVENT
+UID:20270130-matinee-coup-de-pouce@apel-sainte-bernadette.fr
+DTSTAMP:20261202T141500Z
+DTSTART;TZID=Europe/Paris:20270130T090000
+DTEND;TZID=Europe/Paris:20270130T120000
+SUMMARY:Matinée coup de pouce (OGEC)
+DESCRIPTION:Horaires à confirmer (9h-12h le 28 novembre). Pré-inscription sur https://docs.google.com/forms/d/e/1FAIpQLScyhZSqmybEsbUTMKwRo7Q7rI_HYJxujz8lubqVI5vCYuiJ5g/viewform
+LOCATION:École Sainte Bernadette\, 15 rue Nicolas Bataille\, 49000 Angers
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Rappel Matinée coup de pouce (OGEC)
+END:VALARM
+END:VEVENT
+END:VCALENDAR
